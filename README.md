@@ -1,3 +1,5 @@
+# WARNING : this project has been out of development. The continuation is "https://github.com/atu1x/solaris".
+
 # syzygy-standard
 
 **(WIP : this library is still in development; parts of features is uncompleted. (mac/linux support, basic support for unknown devices, ismessyflag, SIMD))**
