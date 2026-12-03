@@ -1,4 +1,4 @@
-# WARNING : this project has been out of development. The continuation is "https://github.com/atu1x/solaris".
+# WARNING : this project has been out of development.
 
 # syzygy-standard
 
